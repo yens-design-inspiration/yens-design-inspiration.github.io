@@ -30,6 +30,7 @@
   ]
  },
  "featured": [
+  "n_muuuuu",
   "n_brandnew",
   "n_itsnicethat",
   "imryh6vqn",
@@ -89,6 +90,22 @@
    "desc": "在倫敦和紐約設有據點的品牌設計公司。Burger King、Walmart 和 Mozilla 的案例適合對照，看品牌改造時哪些既有特徵被保留，又怎麼延伸成新的識別系統。",
    "image_url": "https://cdn.sanity.io/images/w5a1ne1i/production/3c0276bc3003b5d19b15cc8a03ff41cc2d51f1e8-1860x1047.webp?w=960",
    "added": 210
+  },
+  {
+   "id": "n_muuuuu",
+   "title": "MUUUUU.ORG · 企業網站",
+   "url": "https://muuuuu.org/zh/category/industry/company",
+   "main": "靈感參考",
+   "sub": "網頁設計",
+   "tags": [
+    "網站選輯",
+    "日本",
+    "企業官網",
+    "產業分類"
+   ],
+   "desc": "日本老牌網頁設計藝廊，這頁專收生活、基礎建設、工業與製造商的企業官網。做企業網站提案時翻一輪，就知道日本設計師怎麼把硬產業做得乾淨好讀。",
+   "image_url": "https://muuuuu.org/wp-content/themes/muuuuuorg/images/ogp.png",
+   "added": 209
   },
   {
    "id": "imwubs5l2",
