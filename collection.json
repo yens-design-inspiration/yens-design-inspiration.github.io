@@ -47,6 +47,21 @@
  ],
  "items": [
   {
+   "id": "n_angelinawu",
+   "title": "Angelina Wu",
+   "url": "https://www.angelinawwu.com/",
+   "main": "靈感參考",
+   "sub": "作品集",
+   "tags": [
+    "作品集網站",
+    "產品設計",
+    "互動設計"
+   ],
+   "desc": "Angelina Wu 的個人作品集，收錄 Goodreads 閱讀年度回顧與 Sephora 的產品設計案例。Play 區放了數位打字機等互動實驗，頁尾還能直接畫畫。",
+   "image_url": "https://angelinawwu.com/OpenGraph-image.webp",
+   "added": 214
+  },
+  {
    "id": "n_perfectvector",
    "title": "PerfectVector",
    "url": "https://perfectvector.com/zh-TW",
