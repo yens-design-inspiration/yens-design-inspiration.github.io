@@ -46,6 +46,51 @@
  ],
  "items": [
   {
+   "id": "n_turnerduckworth",
+   "title": "Turner Duckworth",
+   "url": "https://turnerduckworth.com/",
+   "main": "靈感參考",
+   "sub": "品牌標誌",
+   "tags": [
+    "品牌識別",
+    "包裝設計",
+    "品牌標誌"
+   ],
+   "desc": "從 Amazon 的 A–Z 微笑箭頭到 Coca-Cola 的品牌案例，可以看見 Turner Duckworth 怎麼把一個簡單的識別元素延伸到包裝與其他接觸點。",
+   "image_url": "https://turnerduckworth.com/media/uploads/turnerduckworth/sitemetadata/site_metadata/TD_SHR_WorkOriginal.jpg",
+   "added": 212
+  },
+  {
+   "id": "n_hardcuore",
+   "title": "HardCuore",
+   "url": "https://hardcuore.com/en",
+   "main": "靈感參考",
+   "sub": "品牌標誌",
+   "tags": [
+    "品牌識別",
+    "包裝設計",
+    "巴西"
+   ],
+   "desc": "里約熱內盧的獨立設計公司。PAZ Energy 借用復古跑步與賽車的視覺語彙做能量飲包裝，Tial 則把水果本身拉回果汁品牌的主角位置。",
+   "image_url": "https://hardcuore.com/images/capa-face.png",
+   "added": 211
+  },
+  {
+   "id": "n_jkrglobal",
+   "title": "JKR（Jones Knowles Ritchie）",
+   "url": "https://www.jkrglobal.com/",
+   "main": "靈感參考",
+   "sub": "品牌標誌",
+   "tags": [
+    "品牌識別",
+    "品牌改造",
+    "包裝設計"
+   ],
+   "desc": "在倫敦和紐約設有據點的品牌設計公司。Burger King、Walmart 和 Mozilla 的案例適合對照，看品牌改造時哪些既有特徵被保留，又怎麼延伸成新的識別系統。",
+   "image_url": "https://cdn.sanity.io/images/w5a1ne1i/production/3c0276bc3003b5d19b15cc8a03ff41cc2d51f1e8-1860x1047.webp?w=960",
+   "added": 210
+  },
+  {
    "id": "imwubs5l2",
    "title": "Lovart – 全球首款 AI 設計智能體 | 幾分鐘搞定專業設計",
    "url": "https://www.lovart.ai/zh-TW",
