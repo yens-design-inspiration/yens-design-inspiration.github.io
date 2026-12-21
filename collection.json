@@ -47,6 +47,21 @@
  ],
  "items": [
   {
+   "id": "n_perfectvector",
+   "title": "PerfectVector",
+   "url": "https://perfectvector.com/zh-TW",
+   "main": "AI 與工具",
+   "sub": "AI 影像",
+   "tags": [
+    "圖片向量化",
+    "SVG",
+    "AI 工具"
+   ],
+   "desc": "把 PNG、JPG 或 WebP 轉成可編輯的向量圖。可以先放大比對原圖與向量路徑，確認線條後再解鎖 SVG、PDF 或 EPS 匯出。",
+   "image_url": "https://perfectvector.com/brand/10c-v1/perfectvector-10c-1200x630.png",
+   "added": 213
+  },
+  {
    "id": "n_turnerduckworth",
    "title": "Turner Duckworth",
    "url": "https://turnerduckworth.com/",
