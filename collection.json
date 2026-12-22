@@ -47,6 +47,21 @@
  ],
  "items": [
   {
+   "id": "n_motto",
+   "title": "Motto®",
+   "url": "https://wearemotto.com/",
+   "main": "靈感參考",
+   "sub": "品牌標誌",
+   "tags": [
+    "品牌策略",
+    "品牌識別",
+    "科技品牌"
+   ],
+   "desc": "品牌策略與設計公司，案例可用來看科技品牌如何把抽象的產品定位轉成網站與識別。Ivo 的官網改版，示範怎麼讓第一次造訪的人看懂 AI 合約審閱工具能做什麼。",
+   "image_url": "https://media.wearemotto.com/wp-content/uploads/2025/03/12152427/Frame-427321698-copy.webp",
+   "added": 215
+  },
+  {
    "id": "n_angelinawu",
    "title": "Angelina Wu",
    "url": "https://www.angelinawwu.com/",
