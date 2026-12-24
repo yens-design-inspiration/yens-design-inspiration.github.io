@@ -47,6 +47,21 @@
  ],
  "items": [
   {
+   "id": "n_lottanieminen",
+   "title": "Lotta Nieminen",
+   "url": "https://www.lottanieminen.com/index",
+   "main": "靈感參考",
+   "sub": "作品集",
+   "tags": [
+    "品牌識別",
+    "包裝設計",
+    "美術指導"
+   ],
+   "desc": "Lotta Nieminen 的設計作品集。Paintbox 把成對的指甲油配色做成雙色抽屜盒。Aplomb 則從書信與文具取材，用封蠟瓶蓋和郵戳圖案把香水做成一封信。",
+   "image_url": "https://lottanieminen-22019.kxcdn.com/media/pages/about/34c0db7139-1635089783/lnworks-14-x315.jpg",
+   "added": 217
+  },
+  {
    "id": "n_boldscandinavia",
    "title": "Bold Scandinavia",
    "url": "https://boldscandinavia.com/",
