@@ -47,6 +47,21 @@
  ],
  "items": [
   {
+   "id": "n_boldscandinavia",
+   "title": "Bold Scandinavia",
+   "url": "https://boldscandinavia.com/",
+   "main": "靈感參考",
+   "sub": "品牌標誌",
+   "tags": [
+    "品牌識別",
+    "動態識別",
+    "北歐設計"
+   ],
+   "desc": "北歐品牌顧問與設計公司。SAS 案例可以看一套航空識別怎麼落到機身塗裝與機上餐盒，Eurovision 2024 則把極光和聲音等化器的直線轉成舞台與轉播的動態語彙。",
+   "image_url": "https://cdn.sanity.io/images/xkmfhygb/production/ac582490c1a615d4ab3b0b86909fef77335ff477-9072x6792.jpg?w=960",
+   "added": 216
+  },
+  {
    "id": "n_motto",
    "title": "Motto®",
    "url": "https://wearemotto.com/",
